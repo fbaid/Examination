@@ -1,0 +1,29 @@
+PROJECT OVERVIEW REPORT
+
+This project involved creating a virtual reality environment using the A-Frame web framework, where I designed a browser-based 3D scene focused on environmental setup, textures, and navigation rather than complex modelling.
+I began by establishing the basic scene structure in HTML and configuring a camera with movement and look controls so users could explore the environment freely. 
+I constructed the floor using a plane element and applied brick and grass textures, adjusting texture repetition to prevent stretching and create a more realistic surface appearance.
+Boundary walls were added using positioned planes with wall textures to define the space, and a sky element was introduced to improve immersion.
+I used the asset management system to organize and reuse textures efficiently for better performance. I also experimented with importing external 3D models by converting OBJ files to GLB format, but texture issues during conversion led me to focus more on building the environment with primitive shapes instead.
+Lighting was configured using ambient and directional lights to achieve balanced visibility across the scene. Some challenges included texture loading problems, scaling and alignment of objects, and maintaining visual quality across large surfaces, but these experiences improved my understanding of VR scene design, texture mapping, lighting setup, and asset management. 
+Overall, the project successfully produced an interactive virtual environment with textured flooring, surrounding walls, sky background, functional navigation, and appropriate lighting, demonstrating practical skills in web-based VR development using A-Frame.
+
+FINAL OUTCOME
+
+The final scene successfully included:
+-A textured floor environment.
+-Surrounding walls forming a defined space.
+-Sky background for immersion.
+-Functional camera navigation.
+-Proper lighting and texture application.
+-The project demonstrated how simple web technologies can create interactive virtual environments.
+
+CHALLENGES ENCOUNTERED
+-Some challenges experienced during the project included:
+-Texture loading problems with converted 3D models.
+-Difficulty maintaining texture quality after model conversion.
+-Alignment of walls and scaling of objects in the scene.
+-Ensuring textures repeated correctly on large surfaces.
+
+Future improvements for this VR villa project would include adding more detailed architectural elements, realistic lighting effects such as shadows and reflections, and interactive features that allow users to open doors, switch lights on or off, or navigate between rooms more naturally.
+I would also optimize textures and models further for smoother performance across different devices, incorporate sound effects to enhance immersion, and expand the outdoor environment with additional landscaping, animations, and smart-home simulation features to create a more engaging and realistic virtual living experience.

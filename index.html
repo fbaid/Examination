@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Dream villa
+  </title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+
+<a-scene>
+
+  <!-- ASSETS -->
+  <a-assets>
+    <img id="brickTex" src="assets/textures/bricks.jpg">
+    <img id="concretefloor" src="assets/textures/concretefloor.jpg">
+    <img id="SKY" src="assets/images/uriel-xtgONQzGgOE-unsplash.jpg">
+    <img id="wall" src="assets/textures/concretefloor.jpg">
+    <img id="grassTex" src="assets/textures/grass.jpg">
+    <a-asset-item id="sofa" src="assets/models/Sofa.glb"></a-asset-item>
+    <a-asset-item id="dine" src="assets/models/17-dinning-table.glb"></a-asset-item>
+    <a-asset-item id="kitchen@" src="assets/models/o2oy55a10yyo-kitchen.glb"></a-asset-item>
+    <a-asset-item id="speaker" src="assets/models/Ac Stacked.glb"></a-asset-item>
+    <a-asset-item id="bed" src="assets/models/Cabana.glb"></a-asset-item>
+    <a-asset-item id="ctable" src="assets/models/Coffee Table.glb"></a-asset-item>
+    <a-asset-item id="tv" src="assets/models/Flat Screen TV.glb"></a-asset-item>
+    <a-asset-item id="bshelf" src="assets/models/Wooden Rack.glb"></a-asset-item>
+    <a-asset-item id="car" src="assets/models/CAR Model.glb"></a-asset-item>
+    <a-asset-item id="deskl" src="assets/models/Desk.glb"></a-asset-item>
+    <a-asset-item id="carrr" src="assets/models/Convertible.glb"></a-asset-item>
+    <a-asset-item id="ball" src="assets/models/beach ball.glb"></a-asset-item>
+    <a-asset-item id="duck" src="assets/models/Rubber Duck Pool Toy.glb"></a-asset-item>
+    <a-asset-item id="poolchair" src="assets/models/Orange Chaise Lounge Chair.glb"></a-asset-item>
+    <a-asset-item id="tree" src="assets/models/Tree.glb"></a-asset-item>
+
+    <img id="walls" src="assets/textures/walls.jpg">
+  </a-assets>
+
+  <!-- CAMERA -->
+  <a-entity position="10 2 10">
+    <a-entity camera look-controls wasd-controls></a-entity>
+  </a-entity>
+
+  <!-- LIGHTS -->
+  <a-entity light="type: ambient; intensity: 0.6"></a-entity>
+  <a-entity light="type: directional; intensity: 1" position="5 10 5"></a-entity>
+
+  <!--sky-->
+  <a-sky src="#SKY"></a-sky>
+
+  <!-- FLOOR -->
+  <a-plane 
+      rotation="-90 0 0"
+      width="50"
+      height="50"
+      src="#brickTex"
+      material="repeat: 25 25; roughness: 1;">
+  </a-plane>
+
+  <!-- WALLS -->
+  <!-- Front wall -->
+  <a-box position="2 2.5 -25" width="46" height="5" depth="0.5" src="#concretefloor"  material="repeat: 25 25; roughness: 1;"></a-box>
+
+  <!-- Back wall -->
+  <a-box position="0 2.5 25" width="50" height="5" depth="0.5"  src="#concretefloor"  material="repeat: 25 25; roughness: 1;"></a-box>
+
+  <!-- Left wall -->
+  <a-box position="-25 2.5 0" width="0.5" height="5" depth="50"  src="#concretefloor"  material="repeat: 25 25; roughness: 1;"></a-box>
+
+  <!-- Right wall -->
+  <a-box position="25 2.5 0" width="0.5" height="5" depth="50"  src="#concretefloor"  material="repeat: 25 25; roughness: 1;"></a-box>
+
+  <!--House-->
+  <a-box position="0 2.5 -20"  src="#walls" side="double" width="40" height="7" depth="0.5"></a-box>
+  <a-box position="5 2.5 20"  src="#walls" side="double" width="31" height="7" depth="0.5"></a-box>
+  <a-box position="20 2.5 0"  src="#walls" side="double" width="0.5" height="7" depth="40"></a-box>
+  <a-box position="-20 2.5 0"  src="#walls" side="double" width="0.5" height="7" depth="40"></a-box>
+
+  <a-box position="0 2.5 0"  src="#walls" side="double" width="0.5" height="7" depth="34"></a-box>
+  <a-box position="0 2.5 0"  src="#walls" side="double" width="34" height="7" depth="0.5"></a-box>
+
+  <a-box position="0 7 0"  src="#wall" side="double" width="50" height="0.5" depth="50"></a-box>
+
+  <!--GRAss-->
+  <a-plane
+    position="0 -1 0" 
+    rotation="-90 0 0"
+    width="500"
+    height="500"
+    src="#grassTex"
+    material="repeat: 50 50; roughness: 1; metalness: 0">
+</a-plane>
+<!--trees-->
+
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-52.5 5.5 -52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-42.5 5.5 -45.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-35.5 5.5 -52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-45.5 5.5 -52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-30.5 5.5 -32.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-48.5 5.5 -25.5"
+          scale="7 7 7"></a-entity>
+
+
+
+
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="52.5 5.5 52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="42.5 5.5 45.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="35.5 5.5 52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="45.5 5.5 52.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="30.5 5.5 32.5"
+          scale="7 7 7"></a-entity>
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="48.5 5.5 25.5"
+          scale="7 7 7"></a-entity>         
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="0 5.5 35.5"
+          scale="7 7 7"></a-entity>         
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="5 5.5 35.5"
+          scale="7 7 7"></a-entity>         
+<a-entity gltf-model="#tree"
+          rotation="0 0 0"
+          position="-5 5.5 45.5"
+          scale="7 7 7"></a-entity>         
+  <!--POOL-->
+  <a-plane position="-10 0.2 10"
+         rotation="-90 0 0"
+         width="10"
+         height="5"
+         color="#4FC3F7"
+         animation="property: material.opacity;
+                    dir: alternate;
+                    dur: 1000;
+                    loop: true;
+                    to: 0.7">
+</a-plane>
+
+<!-- POOL EDGES -->
+<!-- Front edge -->
+<a-box position="-10 0.25 12.6"
+       width="10.4"
+       height="0.3"
+       depth="0.4"
+       color="white"></a-box>
+       <a-entity gltf-model="#ball"
+          position="-10 0.2 10"
+          scale="1 1 1"></a-entity>
+       <a-entity gltf-model="#duck"
+          position="-14 0.2 12"
+          scale="0.1 0.1 0.1"></a-entity>
+
+<!-- Back edge -->
+<a-box position="-10 0.25 7.4"
+       width="10.4"
+       height="0.3"
+       depth="0.4"
+       color="white"></a-box>
+
+<!-- Left edge -->
+<a-box position="-15.2 0.25 10"
+       width="0.4"
+       height="0.3"
+       depth="5.4"
+       color="white"></a-box>
+
+<!-- Right edge -->
+<a-box position="-4.8 0.25 10"
+       width="0.4"
+       height="0.3"
+       depth="5.4"
+       color="white"></a-box>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-12.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-8.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-10.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-6.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-4.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-14.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-entity gltf-model="#poolchair"
+          rotation="0 90 0"
+          position="-16.5 0.5 3.5"
+          scale="25 25 25"></a-entity>
+<a-box
+        width="14"
+        height="4"
+        depth="0.5"
+        position="-10 0.25 16.5"
+        material="src: #walls; repeat:5 5"></a-box>
+
+
+<!--Furniture-->
+
+<a-entity gltf-model="#sofa"
+          position="12.5 0 5.5"
+          scale="1 1 1"></a-entity>
+<a-entity gltf-model="#sofa"
+          position="5.5 0 5.5"
+          scale="1 1 1"></a-entity>
+<a-entity gltf-model="#sofa"
+          rotation="0 90 0"
+          position="3.5 0 10.5"
+          scale="1 1 1"></a-entity>
+
+
+<!--Bed-->
+<a-entity gltf-model="#bed"
+          rotation="0 90 0"
+          position="5.26 0.1 -9.5"
+          scale="0.01 0.01 0.01"></a-entity>
+
+
+<!--bshelf-->
+<a-entity gltf-model="#bshelf"
+          rotation="0 0 0"
+          position="14 0 -18"
+          scale="3 3 3"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 180 0"
+          position="4 0 -1"
+          scale="3 3 3"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 0 0"
+          position="7 0 -18"
+          scale="3 3 3"></a-entity>
+
+<a-entity gltf-model="#deskl"
+          rotation="0 -90 0"
+          position="14 0 -1"
+          scale="2 2 2"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 -90 0"
+          position="19.5 0 15 "
+          scale="3 3 3"></a-entity>
+<!--center t bed-->
+<a-entity gltf-model="#ctable"
+          rotation="0 0 0"
+          position="13 0 -10"
+          scale="2 2 2"></a-entity>
+<a-entity gltf-model="#ctable"
+          rotation="0 0 0"
+          position="10 0 10"
+          scale="2 2 2"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 0 0"
+          position="4 0 1"
+          scale="3 3 3"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 0 0"
+          position="11 0 1"
+          scale="3 3 3"></a-entity>
+
+
+
+<!--kitchen-->
+
+<a-entity gltf-model="#dine"
+          rotation="0 90 0"
+          position="-14 0 -9"
+          scale="0.1 0.1 0.1"></a-entity>
+<a-entity gltf-model="#dine"
+          rotation="0 90 0"
+          position="-7 0 -9"
+          scale="0.1 0.1 0.1"></a-entity>
+
+<a-entity gltf-model="#kitchen@"
+          rotation="0 0 0"
+          position=" -14 -3 -20"
+          scale="2 2 2"></a-entity>
+<a-entity gltf-model="#kitchen@"
+          rotation="0 0 0"
+          position=" -7 -3 -20"
+          scale="2 2 2"></a-entity>
+
+<a-entity gltf-model="#bshelf"
+          rotation="0 -90 0"
+          position="-1 0 -12 "
+          scale="3 3 3"></a-entity>
+<a-entity gltf-model="#bshelf"
+          rotation="0 -90 0"
+          position="-1 0 -6 "
+          scale="3 3 3"></a-entity>
+
+
+<!-- Kitchen Cabinet Facing Opposite Direction -->
+<a-entity position="-8 0 -1" rotation="0 180 0">
+
+  <!-- Lower Cabinet -->
+  <a-box position="0 1 0"
+         width="10"
+         height="2"
+         depth="2"
+         color="#5D4037"></a-box>
+
+  <!-- Countertop -->
+  <a-box position="0 2.1 0"
+         width="13"
+         height="0.2"
+         depth="2.2"
+         color="#B0BEC5"></a-box>
+
+  <!-- Upper Cabinet -->
+  <a-box position="0 4 0"
+         width="15"
+         height="2"
+         depth="1.5"
+         color="#6D4C41"></a-box>
+    <!-- === 4 Cabinet Doors === -->
+  <a-box position="-3.75 1 1.05" width="2.3" height="1.9" depth="0.05" color="#795548"></a-box>
+  <a-box position="-1.25 1 1.05" width="2.3" height="1.9" depth="0.05" color="#795548"></a-box>
+  <a-box position="1.25 1 1.05" width="2.3" height="1.9" depth="0.05" color="#795548"></a-box>
+  <a-box position="3.75 1 1.05" width="2.3" height="1.9" depth="0.05" color="#795548"></a-box>
+
+  <!-- Handles -->
+  <a-cylinder position="-2 1 1.1"
+              radius="0.05"
+              height="1"
+              rotation="0 0 90"
+              color="silver"></a-cylinder>
+
+  <a-cylinder position="2 1 1.1"
+              radius="0.05"
+              height="1"
+              rotation="0 0 90"
+              color="silver"></a-cylinder>
+
+</a-entity>
+
+
+
+
+<!--Tv-->
+<a-entity gltf-model="#tv"
+          rotation="0 180 0"
+          position="10 3.5 19.5 "
+          scale="1.5 1.5 1.5"></a-entity>
+<a-entity gltf-model="#tv"
+          rotation="0 -90 0"
+          position="19.5 3.5 -10 "
+          scale="1.5 1.5 1.5"></a-entity>
+
+<a-box 
+      color="white"
+      width="10"
+      height="1.25"
+      depth="2"
+      position="10.75 1.5 19.5 "></a-box>
+<!--Tv-->
+<a-box 
+      rotation="0 90 0"
+      color="white"
+      width="10"
+      height="1.25"
+      depth="2"
+      position="19.5 1.5 -10 "></a-box>
+
+<!--speakers-->
+<a-entity gltf-model="#speaker"
+          rotation="0 180 0"
+          position="6.5 5 19.5 "
+          scale="2 2 2"></a-entity>
+<a-entity gltf-model="#speaker"
+          rotation="0 180 0"
+          position="15 5 19.5 "
+          scale="2 2 2"></a-entity>
+
+
+<!--Car-->
+
+<a-entity gltf-model="#car"
+          rotation="0 0 0"
+          position="-22.5 0 0 "
+          scale="0.01 0.01 0.01"></a-entity>
+<a-entity gltf-model="#carrr"
+          rotation="0 0 0"
+          position="-22.5 0 10 "
+          scale="0.5 0.5 0.5"></a-entity>
+</a-scene>
+
+</body>
+</html>
